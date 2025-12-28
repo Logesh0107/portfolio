@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quantum Secure VPN | Logesh</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="section parallax project-bg">
+  <div class="content project-page">
+
+    <h1 class="project-title">Quantum Secure VPN</h1>
+
+    <p class="project-meta">
+    <strong>Status:</strong>
+    <span class="status-ongoing">Ongoing</span>
+    &nbsp;|&nbsp; Final Year Team Project
+    </p>
+
+
+    <div class="project-text">
+      <p>
+        This project focuses on designing and implementing a next-generation Virtual
+        Private Network (VPN) that remains secure in the era of quantum computing.
+        The work addresses two critical challenges in modern cybersecurity: the
+        vulnerability of traditional VPN cryptography to future quantum attacks and
+        the growing need for strong user privacy.
+      </p>
+
+      <p>
+        To tackle this, WireGuard was selected as the core VPN protocol, and a stable
+        client–server tunnel was established on Linux systems. Baseline performance
+        metrics such as latency and throughput were measured using classical
+        cryptography, providing a reference point for evaluating post-quantum
+        enhancements.
+      </p>
+
+      <p>
+        Building on this foundation, the project integrates post-quantum cryptography
+        using NIST-approved algorithms, specifically Kyber-768, through the Open
+        Quantum Safe (liboqs) library. A hybrid key exchange mechanism combining
+        Curve25519 and Kyber was implemented using a sidecar-based approach, allowing
+        post-quantum security to be added without modifying WireGuard’s core code.
+      </p>
+
+      <p>
+        The solution is fully software-based and containerized using Docker, enabling
+        consistent deployment across Linux and Windows environments. The project is
+        currently focused on full integration, performance benchmarking, and security
+        evaluation of the hybrid post-quantum VPN.
+      </p>
+
+      <p>
+        Ongoing work includes analyzing the overhead introduced by post-quantum
+        handshakes, validating resistance against classical and quantum threat models,
+        and refining deployment workflows. Once finalized, the system will demonstrate
+        a practical, scalable, and future-proof VPN architecture suitable for both
+        research and industry applications.
+      </p>
+    </div>
+
+    <a href="index.html" class="btn">Back to Portfolio</a>
+
+  </div>
+</section>
+
+</body>
+</html>
